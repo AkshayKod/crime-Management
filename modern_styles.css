@@ -1,0 +1,131 @@
+/* modern_styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --text-light: #ffffff;
+  --primary-color: #0d6efd;
+  --primary-hover: #0b5ed7;
+}
+
+body, html {
+  font-family: 'Outfit', sans-serif !important;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  color: var(--text-light);
+  background-color: #121212; /* Fallback */
+}
+
+/* Background Utility Classes */
+.bg-home {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('home.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.bg-register {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('regi_bg.jpeg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.bg-official {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('official_login_bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Glassmorphism Containers */
+.glass-container {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  box-shadow: var(--glass-shadow);
+  padding: 40px;
+  color: white;
+}
+
+/* Custom Navbar styling */
+.navbar-glass {
+  background: rgba(0, 0, 0, 0.5) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-glass .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: white !important;
+}
+
+.navbar-glass .nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.navbar-glass .nav-link:hover {
+  color: white !important;
+}
+
+/* Form Styling */
+.glass-container .form-control {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 8px;
+  padding: 12px 15px;
+  transition: all 0.3s ease;
+}
+
+.glass-container .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.glass-container .form-control:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.glass-container label {
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Button Styling */
+.btn-glass {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-glass:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.4);
+  color: white;
+}
+
+/* Typography tweaks */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+.content-center {
+  min-height: calc(100vh - 70px); /* adjust based on navbar height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 70px;
+}
